@@ -90,8 +90,8 @@ project-root/
 
 * **Praneeth**: DRL agent implementation
 * **Chinmay**: Environment design and Segment integration
-* **Naman**: Sentiment module using FinBERT
-* **Himanshu**: Streamlit dashboard and integration
+* **Himanshu**: Sentiment module using FinBERT
+* **Amrit**: Streamlit dashboard and integration
 
 ---
 ## Future Work
